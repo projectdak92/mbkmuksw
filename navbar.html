@@ -1,0 +1,71 @@
+<!-- Header: Navbar Pil & User Info Terpisah -->
+<header class="w-100 pt-4 px-3 sticky-top">
+  <div class="container d-flex justify-content-center align-items-center gap-2 gap-md-3">
+    <button class="btn user-avatar-btn p-0 border-0 position-relative" type="button">
+      <img id="nav-brand-avatar" src="assets/img/UKSW.bgwhite.png" alt="User Avatar" class="rounded-circle object-fit-cover">
+    </button>
+
+    <!-- 1. NAVBAR UTAMA (Bentuk Kapsul / Fit-Content) -->
+    <nav class="navbar navbar-expand-md custom-pill-navbar">
+      <div class="container-fluid px-0 px-md-2">
+
+        <!-- Label halaman aktif + ikon (muncul di mobile saat minimized) -->
+        <span class="navbar-brand d-md-none fw-bold gradient-text fs-6 mb-0 ms-3 d-flex align-items-center gap-2" id="mobile-brand-label">
+          <i class="bi bi-speedometer2"></i>
+          <span>Home</span>
+        </span>
+
+        <!-- Tombol Hamburger (Minimize di Mobile) -->
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#pillNavbarContent" aria-controls="pillNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Daftar Menu -->
+        <div class="collapse navbar-collapse justify-content-center" id="pillNavbarContent">
+          <ul class="navbar-nav justify-content-center align-items-md-center gap-2 gap-md-3 mt-3 mt-md-0">
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./" data-target="section-home" data-icon="bi bi-speedometer2">
+                <i class="bi bi-speedometer2"></i><span>Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./registrasi.html" data-target="section-registrasi" data-icon="bi bi-bar-chart-line">
+                <i class="bi bi-bar-chart-line"></i><span>Registrasi</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./feeder.html" data-target="section-feeder" data-icon="bi-building-fill-gear">
+                <i class="bi bi-building-fill-gear"></i><span>Feeder</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- 2. USER INFO TERPISAH (Foto Profil + Dropdown Nama, Email & Logout) -->
+    <div class="dropdown user-dropdown">
+      <button class="btn user-avatar-btn p-0 border-0 position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="User Info">
+        <img id="nav-user-avatar" src="https://ui-avatars.com/api/?name=Budi+Santoso&background=0077ff&color=fff&size=128&bold=true" alt="User Avatar" class="rounded-circle object-fit-cover">
+      </button>
+
+      <!-- Dropdown Card: Nama, Email & Tombol Logout -->
+      <div class="dropdown-menu dropdown-menu-end user-dropdown-menu p-3 mt-2 border-0">
+        <div class="d-flex align-items-center gap-3 pb-2 border-bottom border-light-subtle">
+          <img id="dropdown-user-avatar" src="https://ui-avatars.com/api/?name=Budi+Santoso&background=0077ff&color=fff&size=128&bold=true" alt="Avatar" class="rounded-circle object-fit-cover" width="46" height="46">
+          <div class="overflow-hidden">
+            <h6 id="dropdown-user-name" class="fw-bold mb-0 text-truncate text-dark">Budi Santoso</h6>
+            <small id="dropdown-user-email" class="text-secondary d-block text-truncate">budi.santoso@gmail.com</small>
+          </div>
+        </div>
+        <div class="pt-2">
+          <button type="button" id="btn-logout" class="btn btn-sm btn-outline-danger w-100 rounded-pill fw-semibold d-flex align-items-center justify-content-center gap-2">
+            <i class="bi bi-box-arrow-right"></i> Keluar
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
