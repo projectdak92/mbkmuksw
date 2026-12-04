@@ -1,0 +1,231 @@
+/* === TEMA: VIBRANT NAVBAR + SOFT AIRY SKY BACKGROUND === */
+body {
+  background-color: #f4f9ff;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(14, 165, 233, 0.09) 0px, transparent 55%),
+    radial-gradient(at 85% 20%, rgba(6, 182, 212, 0.08) 0px, transparent 55%),
+    radial-gradient(at 50% 85%, rgba(125, 211, 252, 0.12) 0px, transparent 60%),
+    linear-gradient(180deg, #fafdff 0%, #eef6ff 100%);
+  color: #03396c;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+}
+
+/* Memastikan header & dropdown selalu di lapisan paling atas */
+header {
+  z-index: 1050;
+}
+
+/* === HALAMAN LOGIN (auth.html) === */
+.login-card {
+  max-width: 420px;
+}
+
+.login-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0077ff 0%, #00b4ff 55%, #00e5ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px -4px rgba(0, 149, 255, 0.45);
+}
+
+.btn-google {
+  background-color: #ffffff;
+  color: #1f2937;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px -2px rgba(15, 23, 42, 0.07);
+  transition: all 0.25s ease;
+}
+
+.btn-google:hover {
+  background-color: #f8fafc;
+  color: #0f172a;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -2px rgba(0, 149, 255, 0.18);
+}
+
+/* === NAVBAR UTAMA (Fit-Content sesuai jumlah menu) === */
+.custom-pill-navbar {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(255, 255, 255, 0.98);
+  border-radius: 9999px;
+  padding: 10px 16px;
+  width: fit-content;
+  box-shadow:
+    0 14px 35px -4px rgba(0, 149, 255, 0.16),
+    0 4px 12px -2px rgba(6, 182, 212, 0.08);
+  transition: border-radius 0.3s ease;
+}
+
+/* Gaya Tautan Menu */
+.custom-pill-navbar .nav-link {
+  color: #1e40af;
+  font-weight: 500;
+  font-size: 15.5px;
+  padding: 10px 20px !important;
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+}
+
+.custom-pill-navbar .nav-link i {
+  font-size: 1.05rem;
+  transition: transform 0.25s ease;
+}
+
+.custom-pill-navbar .nav-link:hover {
+  color: #0284c7;
+  background: rgba(224, 242, 254, 0.85);
+}
+
+.custom-pill-navbar .nav-link:hover i {
+  transform: scale(1.2);
+}
+
+/* Gaya Pil Gradasi Cerah & Menyala saat Menu Aktif */
+.custom-pill-navbar .nav-link.active {
+  background: linear-gradient(135deg, #0077ff 0%, #00b4ff 50%, #00e5ff 100%);
+  color: #ffffff !important;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 80, 160, 0.25);
+  box-shadow: 0 6px 20px -2px rgba(0, 168, 255, 0.55);
+}
+
+/* === USER INFO TERPISAH (Avatar + Dropdown) === */
+.user-avatar-btn {
+  width: 58px;
+  height: 58px;
+  padding: 4px !important;  
+}
+
+.user-avatar-btn img {
+  width: 100%;
+  height: 100%;
+}
+
+.user-dropdown-menu {
+  min-width: 260px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 20px;
+  box-shadow: 0 16px 36px -4px rgba(0, 149, 255, 0.22);
+}
+
+/* Efek Teks Gradasi Cerah Berkontras Tinggi */
+.gradient-text {
+  background: linear-gradient(135deg, #004e92 0%, #0077ff 50%, #00b4d8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Kartu Konten Glassmorphism Cerah */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(255, 255, 255, 0.98);
+  border-radius: 24px;
+  box-shadow: 0 12px 30px -5px rgba(0, 149, 255, 0.12);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -6px rgba(0, 168, 255, 0.2);
+}
+
+/* Kotak Ikon di Kartu Layanan */
+.icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 119, 255, 0.14),
+    rgba(0, 229, 255, 0.22)
+  );
+  color: #0077ff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tombol & Badge Kustom */
+.btn-gradient {
+  background: linear-gradient(135deg, #0077ff 0%, #00b4ff 55%, #00d4ff 100%);
+  color: #ffffff;
+  border: none;
+  text-shadow: 0 1px 2px rgba(0, 80, 160, 0.2);
+  box-shadow: 0 6px 20px -2px rgba(0, 149, 255, 0.45);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn-gradient:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -2px rgba(0, 168, 255, 0.6);
+}
+
+.badge-soft {
+  background-color: rgba(0, 149, 255, 0.12);
+  color: #0066cc;
+  font-weight: 600;
+}
+
+/* Penyesuaian saat Tampilan Mobile (Minimized - Floating Overlay) */
+@media (max-width: 767.98px) {
+  .custom-pill-navbar {
+    width: 100%;
+    position: relative;
+    border-radius: 9999px;
+    padding: 8px;
+  }
+
+  .user-avatar-btn {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+  }
+
+  /* Menu dropdown melayang di bawah pil tanpa menggeser konten */
+  .custom-pill-navbar .navbar-collapse {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1.5px solid rgba(255, 255, 255, 0.98);
+    border-radius: 24px;
+    padding: 12px;
+    box-shadow: 0 16px 36px -4px rgba(0, 149, 255, 0.22);
+    z-index: 1055;
+  }
+
+  .custom-pill-navbar .navbar-nav {
+    margin-top: 0 !important;
+  }
+
+  .custom-pill-navbar .nav-link {
+    justify-content: flex-start !important;
+    padding: 10px 18px !important;
+    margin-bottom: 4px;
+  }
+
+  .custom-pill-navbar .nav-item:last-child .nav-link {
+    margin-bottom: 0;
+  }
+}

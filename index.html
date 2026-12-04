@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBKM UKSW</title>
+  <link rel="icon" href="assets/img/dakproject.ico">
+  <script>
+    if (localStorage.getItem('isLoggedIn') !== 'true') {
+      window.location.replace('auth.html');
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Header: Navbar Pil & User Info Terpisah -->
+  <header class="w-100 pt-4 px-3 sticky-top">
+    <div class="container d-flex justify-content-center align-items-center gap-2 gap-md-3">
+      <button class="btn user-avatar-btn p-0 border-0 position-relative" type="button">
+        <img id="nav-brand-avatar" src="assets/img/UKSW.bgwhite.png" alt="User Avatar" class="rounded-circle object-fit-cover">
+      </button>
+
+      <!-- 1. NAVBAR UTAMA (Bentuk Kapsul / Fit-Content) -->
+      <nav class="navbar navbar-expand-md custom-pill-navbar">
+        <div class="container-fluid px-0 px-md-2">
+
+          <!-- Label halaman aktif + ikon (muncul di mobile saat minimized) -->
+          <span class="navbar-brand d-md-none fw-bold gradient-text fs-6 mb-0 ms-3 d-flex align-items-center gap-2" id="mobile-brand-label">
+            <i class="bi bi-speedometer2"></i>
+            <span>Home</span>
+          </span>
+
+          <!-- Tombol Hamburger (Minimize di Mobile) -->
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#pillNavbarContent" aria-controls="pillNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Daftar Menu -->
+          <div class="collapse navbar-collapse justify-content-center" id="pillNavbarContent">
+            <ul class="navbar-nav justify-content-center align-items-md-center gap-2 gap-md-3 mt-3 mt-md-0">
+              <li class="nav-item">
+                <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./" data-target="section-home" data-icon="bi bi-speedometer2">
+                  <i class="bi bi-speedometer2"></i><span>Home</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./registrasi.html" data-target="section-registrasi" data-icon="bi bi-bar-chart-line">
+                  <i class="bi bi-bar-chart-line"></i><span>Registrasi</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link d-flex align-items-center justify-content-center gap-2" href="./feeder.html" data-target="section-feeder" data-icon="bi-building-fill-gear">
+                  <i class="bi bi-building-fill-gear"></i><span>Feeder</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </nav>
+
+      <!-- 2. USER INFO TERPISAH (Foto Profil + Dropdown Nama, Email & Logout) -->
+      <div class="dropdown user-dropdown">
+        <button class="btn user-avatar-btn p-0 border-0 position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="User Info">
+          <img id="nav-user-avatar" src="https://ui-avatars.com/api/?name=Budi+Santoso&background=0077ff&color=fff&size=128&bold=true" alt="User Avatar" class="rounded-circle object-fit-cover">
+        </button>
+
+        <!-- Dropdown Card: Nama, Email & Tombol Logout -->
+        <div class="dropdown-menu dropdown-menu-end user-dropdown-menu p-3 mt-2 border-0">
+          <div class="d-flex align-items-center gap-3 pb-2 border-bottom border-light-subtle">
+            <img id="dropdown-user-avatar" src="https://ui-avatars.com/api/?name=Budi+Santoso&background=0077ff&color=fff&size=128&bold=true" alt="Avatar" class="rounded-circle object-fit-cover" width="46" height="46">
+            <div class="overflow-hidden">
+              <h6 id="dropdown-user-name" class="fw-bold mb-0 text-truncate text-dark">Budi Santoso</h6>
+              <small id="dropdown-user-email" class="text-secondary d-block text-truncate">budi.santoso@gmail.com</small>
+            </div>
+          </div>
+          <div class="pt-2">
+            <button type="button" id="btn-logout" class="btn btn-sm btn-outline-danger w-100 rounded-pill fw-semibold d-flex align-items-center justify-content-center gap-2">
+              <i class="bi bi-box-arrow-right"></i> Logout
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="container flex-grow-1 d-flex align-items-center py-5">
+
+    <!-- 1. SECTION HOME -->
+    <section id="section-home" class="page-section active w-100 text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <span class="badge rounded-pill badge-soft mb-3 px-3 py-2">
+            <i class="bi bi-sparkles me-1"></i> Desain Modern & Responsif
+          </span>
+          <h1 class="display-4 fw-bold gradient-text mb-3">Home Page</h1>
+          <p class="lead text-secondary mb-4">
+            Selamat datang kembali, <span id="welcome-user-name" class="fw-semibold text-primary">Budi Santoso</span>!
+            Nikmati navigasi cepat dengan tema cerah yang lembut di mata.
+          </p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <button class="btn btn-gradient rounded-pill px-4 py-2 fw-semibold nav-trigger" data-go="section-services">
+              Jelajahi Layanan <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+            <button class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold nav-trigger" data-go="section-contact">
+              Hubungi Kami
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECTION SERVICES -->
+    <section id="section-registrasi" class="page-section w-100">
+      <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold gradient-text">Services Page</h1>
+        <p class="text-secondary">Solusi kreatif dan teknologi yang dirancang untuk mengembangkan bisnis Anda.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="glass-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-palette fs-4"></i></div>
+            <h5 class="fw-bold">UI/UX Design</h5>
+            <p class="text-secondary small mb-0">Merancang antarmuka modern yang intuitif, estetis, dan berfokus pada
+              kenyamanan pengguna.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-code-slash fs-4"></i></div>
+            <h5 class="fw-bold">Web Development</h5>
+            <p class="text-secondary small mb-0">Membangun situs web responsif berkecepatan tinggi dengan standar
+              teknologi terkini.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card p-4 h-100">
+            <div class="icon-box mb-3"><i class="bi bi-graph-up-arrow fs-4"></i></div>
+            <h5 class="fw-bold">Digital Strategy</h5>
+            <p class="text-secondary small mb-0">Optimasi performa digital untuk menjangkau audiens yang tepat dan
+              meningkatkan konversi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECTION ABOUT -->
+    <section id="section-feeder" class="page-section w-100">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold gradient-text mb-3">About Page</h1>
+          <p class="text-secondary mb-3">
+            Kami adalah tim kreator dan pengembang yang berfokus pada kesederhanaan, keindahan visual, dan
+            fungsionalitas tinggi.
+          </p>
+          <p class="text-secondary mb-4">
+            Setiap detail dirancang untuk memberikan kejelasan informasi tanpa mengorbankan estetika modern yang ringan
+            dipandang.
+          </p>
+          <div class="row g-3 text-center">
+            <div class="col-4">
+              <div class="glass-card p-3">
+                <h4 class="fw-bold gradient-text mb-0">50+</h4>
+                <small class="text-secondary">Proyek</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="glass-card p-3">
+                <h4 class="fw-bold gradient-text mb-0">99%</h4>
+                <small class="text-secondary">Kepuasan</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="glass-card p-3">
+                <h4 class="fw-bold gradient-text mb-0">24/7</h4>
+                <small class="text-secondary">Dukungan</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="glass-card p-4 p-md-5 text-center">
+            <i class="bi bi-shield-check display-1 gradient-text mb-3"></i>
+            <h5 class="fw-bold">Kualitas & Kepercayaan</h5>
+            <p class="text-secondary small mb-0">Mengutamakan kode yang bersih, struktur terorganisir, dan desain
+              adaptif untuk masa depan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="assets/js/javascript.js"></script>
+</body>
+
+</html>

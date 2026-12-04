@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBKM UKSW</title>
+  <link rel="icon" href="assets/img/dakproject.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Konten Utama 404 -->
+  <main class="container flex-grow-1 d-flex justify-content-center align-items-center py-5 px-3">
+    <div class="glass-card p-4 p-md-5 text-center w-100" style="max-width: 540px;">
+
+      <!-- Ikon -->
+      <div class="icon-box mx-auto mb-3" style="width: 64px; height: 64px; border-radius: 18px;">
+        <i class="bi bi-compass fs-2"></i>
+      </div>
+
+      <!-- Angka 404 Gradasi -->
+      <h1 class="display-1 fw-bold gradient-text mb-2" style="letter-spacing: -2px;">404</h1>
+
+      <!-- Judul & Deskripsi -->
+      <h2 class="h4 fw-bold mb-3">Halaman Tidak Ditemukan</h2>
+      <p class="text-secondary mb-4">
+        Maaf, halaman yang Anda cari tidak tersedia, telah dipindahkan, atau alamat URL yang dimasukkan salah.
+      </p>
+
+      <!-- Tombol Navigasi -->
+      <div class="d-flex justify-content-center gap-2 gap-sm-3 flex-wrap">
+        <a href="./" id="btn-back-home" class="btn btn-gradient rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2">
+          <i class="bi bi-house-door"></i>
+          <span>Kembali ke Beranda</span>
+        </a>
+        <button type="button" onclick="window.history.back()" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2">
+          <i class="bi bi-arrow-left"></i>
+          <span>Sebelumnya</span>
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <!-- Logika Mandiri: Arahkan ke auth.html jika belum login -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const btnBackHome = document.getElementById("btn-back-home");
+      const isLoggedIn = localStorage.getItem("isLoggedIn") === "true";
+
+      if (!isLoggedIn && btnBackHome) {
+        btnBackHome.setAttribute("href", "auth.html");
+        btnBackHome.querySelector("span").textContent = "Kembali ke Login";
+      }
+    });
+  </script>
+</body>
+
+</html>
