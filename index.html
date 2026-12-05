@@ -6,13 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MBKM UKSW</title>
   <link rel="icon" href="assets/img/dakproject.ico">
-  <script>
-    if (localStorage.getItem('isLoggedIn') !== 'true') {
-      window.location.replace('auth.html');
-    } /*else if (!localStorage.getItem('selectedTahunAjaran')) {
-      window.location.replace('./');
-    }*/
-  </script>
+  <script src="assets/js/userinit.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css">
@@ -20,6 +14,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
   <script src='https://cdn.jsdelivr.net/npm/sweetalert2@11.17.2/dist/sweetalert2.all.min.js'></script>
+  <script src="assets/js/navbar.js"></script>
 </head>
 
 <body class="d-flex flex-column min-vh-100">
